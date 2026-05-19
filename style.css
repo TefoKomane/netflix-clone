@@ -1,0 +1,207 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background-color:black;
+font-family:Arial, Helvetica, sans-serif;
+color:white;
+}
+
+.hero{
+height:100vh;
+background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url("images/banner.jpg");
+background-size:cover;
+background-position:center;
+padding:20px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo img{
+width:140px;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-size:15px;
+}
+
+.nav-links a:hover{
+color:red;
+}
+
+.signin-btn{
+background-color:red;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+border-radius:4px;
+}
+
+.hero-content{
+margin-top:180px;
+text-align:center;
+}
+
+.hero-content h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+margin-bottom:15px;
+font-size:20px;
+}
+
+.get-started{
+margin-top:20px;
+}
+
+.get-started input{
+padding:15px;
+width:300px;
+border:none;
+outline:none;
+}
+
+.get-started button{
+padding:15px;
+background-color:red;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.trending{
+padding:40px;
+}
+
+.trending h2{
+margin-bottom:20px;
+}
+
+.movie-row{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.movie-card img{
+width:220px;
+height:300px;
+object-fit:cover;
+border-radius:5px;
+transition:0.3s;
+}
+
+.movie-card img:hover{
+transform:scale(1.05);
+}
+
+.trailer-section{
+padding:40px;
+}
+
+.trailer-section h2{
+margin-bottom:20px;
+}
+
+.trailer-video{
+max-width:800px;
+margin:auto;
+}
+
+.features{
+display:flex;
+justify-content:space-around;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.feature-box{
+background-color:#1b1b1b;
+padding:30px;
+width:300px;
+margin:15px;
+border-radius:10px;
+}
+
+.faq{
+padding:40px;
+}
+
+.faq h2{
+text-align:center;
+margin-bottom:30px;
+font-size:40px;
+}
+
+details{
+background-color:#2d2d2d;
+margin-bottom:10px;
+padding:20px;
+cursor:pointer;
+}
+
+summary{
+font-size:20px;
+font-weight:bold;
+}
+
+details p{
+margin-top:10px;
+font-size:16px;
+line-height:1.5;
+}
+
+.footer{
+text-align:center;
+padding:20px;
+background-color:#111;
+margin-top:30px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:35px;
+}
+
+.nav-links{
+display:none;
+}
+
+.get-started input{
+width:100%;
+margin-bottom:10px;
+}
+
+.get-started button{
+width:100%;
+}
+
+.movie-row{
+justify-content:center;
+}
+
+.features{
+flex-direction:column;
+align-items:center;
+}
+
+}
